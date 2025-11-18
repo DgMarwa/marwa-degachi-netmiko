@@ -45,3 +45,6 @@ def acces_netmiko():
 if __name__ == "__main__":
     print("Hello, Git!")
     acces_netmiko()
+def dire_salut():
+print("Salut, Git!")
+dire_salut()
